@@ -1,6 +1,6 @@
 
 
-# TaskFlow API
+# 📓 TaskFlow API
 
 API RESTful para gerenciamento de projetos e tarefas, construída com Node.js, Express e MySQL.
 
